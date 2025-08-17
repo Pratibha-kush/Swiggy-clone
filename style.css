@@ -1,0 +1,412 @@
+    @import url('https://fonts.googleapis.com/css2?family=Jost:ital,wght@0,100..900;1,100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Red+Hat+Display:ital,wght@0,300..900;1,300..900&family=Urbanist:ital,wght@0,100..900;1,100..900&display=swap');
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "montserrat", sans-serif;
+    }
+    /* #ff5200 */
+    
+    main {
+        position: relative;
+        background: linear-gradient(to bottom, #ff5200, #fc5f17);
+    }
+    
+    .section-navbar .container {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 28px 150px;
+    }
+    
+    .section-navbar .navbar ul {
+        display: flex;
+        gap: 2rem;
+        margin-left: -20rem;
+        list-style-type: none;
+        margin-top: 16px;
+        & li a {
+            color: #ffffff;
+            text-decoration: none;
+            letter-spacing: -0.5px;
+            font-weight: 0;
+            font-size: 1rem;
+            display: inline-block;
+            position: relative;
+        }
+        & .navbar-item:nth-child(3) {
+            border: 1.5px solid white;
+            border-radius: 15px;
+            padding: 16px 20px;
+            margin-top: -16px;
+        }
+        & .navbar-item:nth-child(4) {
+            background-color: black;
+            border: 1.5px solid rgb(0, 0, 0);
+            border-radius: 15px;
+            padding: 16px 40px;
+            margin-top: -16px;
+        }
+    }
+    
+    .section-hero {
+        color: rgb(255, 255, 255);
+        font-size: 48px;
+        font-weight: 700;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        margin: 60px 22rem;
+        padding: 0 0 0 12px;
+    }
+    
+    .inputs {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        gap: 3rem;
+        height: 5rem;
+        margin-top: -40px;
+        /* padding: 20px 20px; */
+    }
+    
+    .location-input,
+    .search-input {
+        background-color: #ffffff;
+        border-radius: 15px;
+        padding: 10px 15px;
+        border: none;
+        outline: none;
+        font-size: 16px;
+        color: #333333;
+        background-color: white;
+        &::placeholder {
+            color: #a0a0a0;
+        }
+    }
+    
+    .location-icon {
+        font-size: 25px;
+        color: #ff5200;
+    }
+    
+    .dropdown-icon {
+        font-size: 20px;
+        color: #555555;
+    }
+    
+    .search-icon {
+        font-size: 25px;
+        color: #555555;
+    }
+    
+    .image img {
+        width: 16%;
+        height: auto;
+        position: absolute;
+        top: 16%;
+    }
+    
+    .image-left {
+        left: 0;
+    }
+    
+    .image-right {
+        right: 0;
+    }
+    
+    .grid {
+        display: grid;
+        margin: 1rem 5rem;
+    }
+    
+    .cols--three {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 1.2rem;
+    }
+    
+    .rows--two {
+        grid-auto-flow: column;
+        gap: 2rem;
+        margin: 10rem 11rem;
+        padding-bottom: 3rem;
+        grid-template-rows: repeat(2, 1fr);
+        overflow-x: scroll;
+        scrollbar-width: none;
+    }
+    
+    .section-offers {
+        min-width: 300px;
+        background-color: white;
+        border-radius: 40px;
+        display: flex;
+        flex-direction: column;
+        padding: 1.5rem 0 0 1.5rem;
+        line-height: 2.4rem;
+        margin: 10px 20px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        text-transform: uppercase;
+    }
+    
+    .common-text--highlight {
+        color: rgb(38, 38, 38);
+        font-weight: 800;
+        font-size: 2rem;
+    }
+    
+    .section-common--title {
+        color: #a1a1a1;
+        font-weight: 500;
+        font-size: 1.3rem;
+    }
+    
+    .offer--highlight {
+        color: #ff5200;
+        font-size: 1.1rem;
+        font-weight: 700;
+        background: linear-gradient(to right, #ffdfd1, white, white);
+        border-radius: 5rem;
+        padding-left: 1rem;
+    }
+    
+    .arrow-icon i {
+        color: #ff5200;
+        font-size: 2.6rem;
+        padding-top: 30px;
+    }
+    
+    .icon--image {
+        display: flex;
+    }
+    
+    .section-offers img {
+        padding-left: 8rem;
+        padding-right: 0;
+        width: 16rem;
+        padding-right: 0;
+    }
+    
+    .food--variety {
+        text-align: center;
+        & .food img {
+            width: 10rem;
+            height: 10rem;
+            padding-bottom: 10px;
+        }
+    }
+    
+    .variety--button {
+        font-size: 1.2rem;
+        font-weight: lighter;
+        color: #555555;
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .section--subheading {
+        margin: -1rem 11rem;
+        margin-top: 8rem;
+        font-size: 24px;
+        font-weight: 600;
+        letter-spacing: -0.6px;
+    }
+    
+    .rows--one {
+        display: flex;
+        flex-direction: row;
+        overflow-x: scroll;
+        scrollbar-width: none;
+        margin: 3rem 11rem;
+        gap: 3rem;
+        text-align: center;
+        padding-bottom: 3rem;
+        & img {
+            width: 135px;
+            height: 170px;
+            border: #333333;
+            border-radius: 10px;
+        }
+    }
+    
+    .name {
+        padding-top: 1rem;
+        font-size: 18px;
+        font-weight: 600;
+        line-height: 24px;
+        letter-spacing: -0.5px;
+        color: rgba(0, 0, 0, 0.7);
+        background: none;
+        border: none;
+        cursor: pointer;
+    }
+    
+    .resturants--div {
+        margin: 3rem 11rem;
+        display: flex;
+        overflow-x: scroll;
+        scrollbar-width: none;
+        gap: 1.2rem;
+        & img {
+            height: 12rem;
+            width: auto;
+            border-radius: 20px;
+        }
+        & .resturants {
+            box-shadow: rgba(27, 30, 36, 0.08) 0px 0px 7.905px;
+            line-height: 1.2rem;
+            border-radius: 20px;
+            font-size: 14px;
+            color: #505050;
+            padding-bottom: 3rem;
+            & button {
+                font-size: 1rem;
+                color: #1ba672;
+                margin: 0.8rem 0.4rem;
+                padding: 7px;
+                padding-right: 6.5rem;
+                border-radius: 8px;
+                background: #c8f9e5;
+                border: none;
+                cursor: pointer;
+            }
+            & p,
+            .section-offers,
+            .offer--code {
+                padding: 0 1rem;
+            }
+            & .special--offer {
+                background-color: #1ba672;
+                color: white;
+                font-weight: 700;
+                margin-bottom: 0;
+                padding-right: 5rem;
+            }
+            & .offer--code {
+                color: #5134b6;
+            }
+        }
+    }
+    
+    .app--panel {
+        margin-top: 5rem;
+        background-color: #171c1d;
+        display: flex;
+        justify-content: space-between;
+        line-height: 3em;
+        & img {
+            width: 8rem;
+            margin: 4rem 0 0 14rem;
+        }
+        & h2 {
+            color: white;
+            margin: 0rem 0 0 14rem;
+            font-size: 2.5rem;
+            letter-spacing: 1px;
+        }
+        & p {
+            color: #555555;
+            margin: 0 0 0 14rem;
+            font-size: 1.2rem;
+            letter-spacing: 0.3px;
+        }
+        & .scanner {
+            width: 30rem;
+            height: auto;
+            margin: 2rem 10rem -1.15rem 0;
+        }
+    }
+    
+    .delivery--cities {
+        display: grid;
+        justify-content: center;
+        grid-template-columns: repeat(4, 1fr);
+        margin: 3rem 14rem 0 14rem;
+        gap: 2rem;
+        & button {
+            padding: 1.2rem;
+            font-weight: 550;
+            color: #3e3e3e;
+            background: none;
+            justify-content: center;
+            border-radius: 12px;
+            display: flex;
+            border: 1.5px solid rgba(2, 6, 12, 0.15);
+            text-decoration: none;
+            cursor: pointer;
+        }
+        & :nth-last-child(1) {
+            color: #ff5200;
+        }
+    }
+    
+    footer {
+        background-color: rgb(240, 240, 245);
+        margin-top: 3rem;
+        padding: 40px 15% 45px 15%;
+    }
+    
+    .footer--top {
+        display: grid;
+        grid-template-columns: repeat(5, 1fr);
+        gap: 0;
+        background-color: rgb(240, 240, 245);
+        & img {
+            width: 8rem;
+            height: auto;
+        }
+        & h3 {
+            font-weight: 550;
+            font-size: 18px;
+            line-height: 2.5rem;
+            letter-spacing: -0.45px;
+            color: rgba(2, 6, 12, 0.92);
+        }
+        & ul,
+        p,
+        button {
+            font-weight: 200;
+            font-size: 16px;
+            line-height: 21px;
+            letter-spacing: -0.4px;
+            line-height: 2.5rem;
+            color: rgba(2, 6, 12, 0.6);
+            & button {
+                border-radius: 8px;
+                padding: 0 10px 0 5px;
+                border-color: rgba(2, 6, 12, 0.15);
+                ;
+            }
+        }
+        & .contact--legal,
+        .Swiggy--social {
+            display: grid;
+            grid-template-rows: repeat(2, 1fr);
+            gap: 3rem;
+            & i {
+                color: rgba(2, 6, 12, 0.6);
+                padding: 6px;
+                font-size: 1.5rem;
+            }
+        }
+    }
+    
+    .line {
+        height: 1.5px;
+        width: 130%;
+        margin: 30px -10rem 10px -10rem;
+        background: rgba(2, 6, 12, 0.4);
+    }
+    
+    .footer--bottom {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        gap: 2rem;
+        padding-top: 20px;
+        color: rgba(2, 6, 12, 0.7);
+        & img {
+            width: 10rem;
+        }
+    }
